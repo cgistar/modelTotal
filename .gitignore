@@ -1,0 +1,9 @@
+/modeltotal
+/modeltotal.exe
+.DS_Store
+.env
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
